@@ -1,0 +1,13 @@
+{
+  "name": "@localcoder/core",
+  "version": "0.4.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "latest",
+    "ignore": "^7.0.0",
+    "turndown": "^7.2.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": { "@types/turndown": "^5.0.5" }
+}

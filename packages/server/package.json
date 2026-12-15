@@ -1,0 +1,25 @@
+{
+  "name": "@localcoder/server",
+  "version": "0.4.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "bun src/index.ts"
+  },
+  "dependencies": {
+    "@localcoder/core": "workspace:*",
+    "@xterm/addon-fit": "^0.10.0",
+    "@xterm/xterm": "^5.5.0",
+    "diff": "^8.0.0",
+    "highlight.js": "^11.11.0",
+    "lucide-react": "^1.90.0",
+    "marked": "^15.0.0",
+    "qrcode-generator": "^2.0.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0"
+  }
+}

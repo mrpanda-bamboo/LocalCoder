@@ -1,0 +1,42 @@
+name: Bug report
+description: Something does not work as described
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What did you do, what did you expect, what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a project with ...
+        2. Ask ...
+        3. ...
+  - type: input
+    id: version
+    attributes:
+      label: LocalCoder version
+      placeholder: "0.4.0 (Settings → General, or lc --version)"
+    validations:
+      required: true
+  - type: dropdown
+    id: frontend
+    attributes:
+      label: Where
+      options: [Desktop app, Terminal (lc), Phone (Remote Control)]
+  - type: input
+    id: hardware
+    attributes:
+      label: GPU, driver and engine
+      placeholder: "RTX 4090 24 GB, driver 621.47, Seppia 0.6.4 (see /status)"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Output of /doctor, or ~/.localcoder/seppia/server.log. Remove private paths first.
+      render: text

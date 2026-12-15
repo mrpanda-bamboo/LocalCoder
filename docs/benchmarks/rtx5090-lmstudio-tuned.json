@@ -1,0 +1,44 @@
+{
+  "label": "LM Studio, 92% GPU, 1 slot, MTP",
+  "url": "http://127.0.0.1:1234/v1",
+  "gpu": "NVIDIA GeForce RTX 5090, 32607 MiB, 621.47",
+  "date": "2026-12-15T23:28:47.225Z",
+  "results": [
+    {
+      "id": "short-text",
+      "label": "Short answer (prose)",
+      "promptTokens": 38,
+      "tokPerSec": 116,
+      "firstTokenS": 0.07,
+      "runs": [
+        121,
+        106,
+        116
+      ]
+    },
+    {
+      "id": "code",
+      "label": "Code generation",
+      "promptTokens": 38,
+      "tokPerSec": 162,
+      "firstTokenS": 0.09,
+      "runs": [
+        149,
+        164,
+        162
+      ]
+    },
+    {
+      "id": "long-context",
+      "label": "Answer after a ~45K-token prompt",
+      "promptTokens": 41017,
+      "tokPerSec": 102,
+      "firstTokenS": 10.26,
+      "runs": [
+        102,
+        109,
+        96
+      ]
+    }
+  ]
+}

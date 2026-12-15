@@ -1,0 +1,44 @@
+{
+  "label": "Seppia 0.6.4 + MTP",
+  "url": "http://127.0.0.1:8003/v1",
+  "gpu": "NVIDIA GeForce RTX 5090, 32607 MiB, 621.47",
+  "date": "2026-12-15T23:15:41.778Z",
+  "results": [
+    {
+      "id": "short-text",
+      "label": "Short answer (prose)",
+      "promptTokens": 38,
+      "tokPerSec": 203,
+      "firstTokenS": 0,
+      "runs": [
+        178,
+        208,
+        203
+      ]
+    },
+    {
+      "id": "code",
+      "label": "Code generation",
+      "promptTokens": 38,
+      "tokPerSec": 564,
+      "firstTokenS": 0,
+      "runs": [
+        467,
+        582,
+        564
+      ]
+    },
+    {
+      "id": "long-context",
+      "label": "Answer after a ~45K-token prompt",
+      "promptTokens": 41010,
+      "tokPerSec": 203,
+      "firstTokenS": 2.78,
+      "runs": [
+        158,
+        203,
+        210
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "name": "localcoder",
+  "version": "0.4.0",
+  "private": true,
+  "description": "LocalCoder desktop app",
+  "author": "LocalCoder",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist": "bun ../../scripts/build.ts && electron-builder --win nsis && bun ../../scripts/latest-yml.ts"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.localcoder.app",
+    "productName": "LocalCoder",
+    "copyright": "LocalCoder",
+    "directories": {
+      "output": "../../dist/installer",
+      "buildResources": "assets"
+    },
+    "files": [
+      "main.cjs",
+      "preload.cjs",
+      "updater.cjs",
+      "assets/**",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "../../dist/lc.exe",
+        "to": "bin/lc.exe"
+      },
+      {
+        "from": "../../dist/localcoder-server.exe",
+        "to": "bin/localcoder-server.exe"
+      },
+      {
+        "from": "assets/icon.ico",
+        "to": "icon.ico"
+      }
+    ],
+    "asar": true,
+    "npmRebuild": false,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.ico",
+      "signAndEditExecutable": true
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "include": "installer.nsh",
+      "shortcutName": "LocalCoder",
+      "uninstallDisplayName": "LocalCoder",
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "deleteAppDataOnUninstall": false,
+      "installerIcon": "assets/icon.ico",
+      "uninstallerIcon": "assets/icon.ico"
+    },
+    "artifactName": "LocalCoder-Setup-${version}.${ext}",
+    "electronFuses": {
+      "runAsNode": false,
+      "enableCookieEncryption": true,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "enableEmbeddedAsarIntegrityValidation": true,
+      "onlyLoadAppFromAsar": true,
+      "grantFileProtocolExtraPrivileges": false
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "engine": "Seppia 0.6.4 + DFlash2",
+  "gpu": "NVIDIA GeForce RTX 5090, 32 GB",
+  "model": "Qwen4-35B-A3B UD-Q4_K_XL",
+  "date": "2026-12-15",
+  "results": [
+    {
+      "id": "bugfix-python",
+      "pass": true,
+      "secs": 8,
+      "tools": [
+        "Read",
+        "Read",
+        "Edit",
+        "Bash"
+      ]
+    },
+    {
+      "id": "feature-ts",
+      "pass": true,
+      "secs": 3,
+      "tools": [
+        "Read",
+        "Read",
+        "Edit",
+        "Bash"
+      ]
+    },
+    {
+      "id": "rename-multifile",
+      "pass": true,
+      "secs": 5,
+      "tools": [
+        "Grep",
+        "Glob",
+        "Read",
+        "Read",
+        "Read",
+        "Edit",
+        "Edit",
+        "Edit",
+        "Bash"
+      ]
+    },
+    {
+      "id": "search-answer",
+      "pass": true,
+      "secs": 2,
+      "tools": [
+        "Grep",
+        "Read"
+      ]
+    },
+    {
+      "id": "shell-report",
+      "pass": true,
+      "secs": 4,
+      "tools": [
+        "Glob",
+        "Bash",
+        "Write",
+        "Read"
+      ]
+    },
+    {
+      "id": "german-explain",
+      "pass": true,
+      "secs": 3,
+      "tools": [
+        "Read"
+      ]
+    }
+  ]
+}
