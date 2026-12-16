@@ -7,7 +7,7 @@
     "@modelcontextprotocol/sdk": "latest",
     "ignore": "^7.0.0",
     "turndown": "^7.2.0",
-    "zod": "^3.25.0"
+    "zod": "^4.6.7"
   },
   "devDependencies": { "@types/turndown": "^5.0.5" }
 }
