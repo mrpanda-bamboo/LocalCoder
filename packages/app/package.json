@@ -10,7 +10,7 @@
     "dist": "bun ../../scripts/build.ts && electron-builder --win nsis && bun ../../scripts/latest-yml.ts"
   },
   "devDependencies": {
-    "electron": "^45.7.0",
+    "electron": "^45.8.2",
     "electron-builder": "^26.18.0"
   },
   "build": {
